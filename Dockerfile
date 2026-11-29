@@ -2,7 +2,7 @@ FROM ubuntu:24.04
 
 ENV DEBIAN_FRONTEND=noninteractive
 ENV MODEL_DIR=/app/models
-ENV MODEL_NAME=Qwen3.5-0.8B-Q8_0.llamafile
+ENV MODEL_NAME=Qwen3.5-4B-Q5_K_S.llamafile
 
 WORKDIR /app
 

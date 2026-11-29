@@ -2,8 +2,8 @@
 
 set -euo pipefail
 
-MODEL_NAME="${MODEL_NAME:-Qwen3.5-0.8B-Q8_0.llamafile}"
-MODEL_URL="${MODEL_URL:-https://huggingface.co/mozilla-ai/llamafile_0.10/resolve/main/Qwen3.5-0.8B-Q8_0.llamafile}"
+MODEL_NAME="${MODEL_NAME:-Qwen3.5-4B-Q5_K_S.llamafile}"
+MODEL_URL="${MODEL_URL:-https://huggingface.co/mozilla-ai/llamafile_0.10/resolve/main/Qwen3.5-4B-Q5_K_S.llamafile}"
 
 MODEL_DIR="${MODEL_DIR:-/app/models}"
 MODEL_PATH="${MODEL_DIR}/${MODEL_NAME}"
