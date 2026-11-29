@@ -21,6 +21,6 @@ ENV MODEL_URL=${MODEL_URL}
 
 RUN download-model
 
-EXPOSE 8080
+EXPOSE 8081
 
-ENTRYPOINT ["/bin/bash", "-c", "exec \"$MODEL_DIR/$MODEL_NAME\" --server --no-webui --host 0.0.0.0 --port 8080"]
+ENTRYPOINT ["/bin/bash", "-c", "exec \"$MODEL_DIR/$MODEL_NAME\" --server --no-webui --host 0.0.0.0 --port 8081"]
